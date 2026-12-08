@@ -1,41 +1,35 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="ur">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About Stockify | Inventory Management Software</title>
-  <meta name="description" content="Learn about Stockify, the inventory management platform that helps teams track stock, warehouses, suppliers and movements in one place.">
-  <link rel="canonical" href="https://codeaibc.commandercity.org/madihamajeedaibc/stockify-2/about.html">
-  <meta name="robots" content="index, follow">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="About Stockify | Inventory Management Software">
-  <meta property="og:description" content="Learn about Stockify, the inventory management platform that helps teams track stock in one place.">
-  <meta property="og:url" content="https://codeaibc.commandercity.org/madihamajeedaibc/stockify-2/about.html">
-  <meta property="og:image" content="assets/logo-mark.svg">
-  <meta name="twitter:card" content="summary">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles/stylex.css">
+  <meta name="description" content="Stockify ke bare mein jaanein: ek simple aur mazboot inventory management system jo stock, warehouses aur suppliers ko ek jagah manage karta hai." />
+  <link rel="canonical" href="about.html" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="About Stockify" />
+  <meta property="og:description" content="Stockify ke bare mein jaanein: inventory management ka aasan hal." />
+  <meta property="og:image" content="assets/logo-mark.svg" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles/stylex.css" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "AboutPage",
+    "@type": "WebPage",
     "name": "About Stockify",
-    "url": "https://codeaibc.commandercity.org/madihamajeedaibc/stockify-2/about.html",
-    "description": "Learn about Stockify, the inventory management platform for stock, warehouses, suppliers and movements.",
-    "isPartOf": {
-      "@type": "WebSite",
-      "name": "Stockify",
-      "url": "https://codeaibc.commandercity.org/madihamajeedaibc/stockify-2/"
-    }
+    "description": "Stockify ke bare mein jaanein: inventory management ka aasan hal.",
+    "url": "about.html"
   }
   </script>
 </head>
-<body class="public-page">
+<body class="about-page">
 
   <header class="site-header">
     <div class="container site-header__inner">
       <a class="brand" href="index.html" aria-label="Stockify home">
-        <img src="assets/logo-mark.svg" width="32" height="32" alt="Stockify logo" fetchpriority="high">
+        <img class="brand__logo" src="assets/logo-mark.svg" width="32" height="32" alt="Stockify logo" />
         <span class="brand__name">Stockify</span>
       </a>
       <nav class="site-nav" aria-label="Main navigation">
@@ -46,119 +40,48 @@
         <a href="contact.html">Contact</a>
       </nav>
       <div class="site-header__actions">
-        <a class="btn btn--ghost" href="login.html">Log in</a>
-        <a class="btn btn--primary" href="signup.html">Get started</a>
+        <a class="btn btn--ghost" href="login.html">Login</a>
+        <a class="btn btn--primary" href="signup.html">Sign up</a>
       </div>
     </div>
   </header>
 
-  <main id="main">
-
+  <main class="container">
     <section class="about-hero" aria-labelledby="about-title">
-      <div class="container about-hero__inner">
-        <p class="eyebrow">About Stockify</p>
-        <h1 id="about-title" class="about-hero__title">Inventory clarity for growing teams</h1>
-        <p class="about-hero__lead">
-          Stockify is an inventory management platform that brings your stock, warehouses,
-          suppliers and movements into one clear workspace, so your team always knows what is on the shelf.
-        </p>
-        <div class="about-hero__actions">
-          <a class="btn btn--primary btn--lg" href="signup.html">Start free</a>
-          <a class="btn btn--ghost btn--lg" href="contact.html">Talk to us</a>
-        </div>
+      <p class="eyebrow">About Stockify</p>
+      <h1 id="about-title">Inventory ko aasan aur bharosemand banana</h1>
+      <p class="lead">Stockify ek simple aur mazboot inventory management system hai jo stock, warehouses, suppliers aur stock movements ko ek hi jagah manage karne mein madad karta hai.</p>
+      <div class="about-hero__actions">
+        <a class="btn btn--primary" href="signup.html">Free mein shuru karein</a>
+        <a class="btn btn--ghost" href="contact.html">Humse baat karein</a>
       </div>
     </section>
 
     <section class="about-section" aria-labelledby="mission-title">
-      <div class="container">
-        <header class="about-section__head">
-          <p class="eyebrow">Our mission</p>
-          <h2 id="mission-title" class="about-section__title">Less guesswork, more control</h2>
-          <p class="about-section__intro">
-            We built Stockify because spreadsheets and manual counts break down as businesses grow.
-            Our goal is simple: give every stock decision a reliable record behind it.
-          </p>
-        </header>
-
-        <ul class="about-grid" role="list">
-          <li class="about-card">
-            <span class="about-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg>
-            </span>
-            <h3 class="about-card__title">Real-time stock</h3>
-            <p class="about-card__text">Every stock-in, stock-out and transfer updates your numbers instantly across all warehouses.</p>
-          </li>
-          <li class="about-card">
-            <span class="about-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.2 3.4-5 6.5-5s5.7 1.8 6.5 5"/><path d="M16 4.5a3.5 3.5 0 010 7M21.5 20c-.5-2.3-2-3.9-4.2-4.6"/></svg>
-            </span>
-            <h3 class="about-card__title">Built for teams</h3>
-            <p class="about-card__text">Role-based access keeps staff focused on their work while admins stay in control of sensitive data.</p>
-          </li>
-          <li class="about-card">
-            <span class="about-card__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15l4-5 3 3 5-6"/></svg>
-            </span>
-            <h3 class="about-card__title">Clear reporting</h3>
-            <p class="about-card__text">Movement history and stock reports help you spot trends, low stock and slow-moving items early.</p>
-          </li>
-        </ul>
+      <div class="about-grid">
+        <article class="about-card">
+          <span class="about-card__icon" aria-hidden="true">&#9733;</span>
+          <h2 id="mission-title">Hamara mission</h2>
+          <p>Chhote aur darmiyane kaarobar ko wo tools dena jo pehle sirf bade enterprises ke paas hote thay, taake har stock movement sahi aur trackable ho.</p>
+        </article>
+        <article class="about-card">
+          <span class="about-card__icon" aria-hidden="true">&#9635;</span>
+          <h2>Hamara tareeqa</h2>
+          <p>Hum sadgi par zor dete hain. Clean dashboard, fori alerts aur wazeh reports ke zariye aap ko pata rehta hai ke kya kab kahan hai.</p>
+        </article>
+        <article class="about-card">
+          <span class="about-card__icon" aria-hidden="true">&#10003;</span>
+          <h2>Bharosa</h2>
+          <p>Aap ka data mehfooz hai. Har user ka role aur access control hota hai, aur har action ka record rakha jata hai.</p>
+        </article>
       </div>
     </section>
-
-    <section class="about-section about-section--alt" aria-labelledby="values-title">
-      <div class="container about-split">
-        <div class="about-split__text">
-          <p class="eyebrow">What we value</p>
-          <h2 id="values-title" class="about-section__title">Simple, accurate and trustworthy</h2>
-          <p class="about-section__intro">
-            Inventory software should feel calm, not complicated. We focus on clean screens,
-            accurate records and an audit trail for every change, so you can trust the numbers you act on.
-          </p>
-        </div>
-        <ol class="about-steps">
-          <li class="about-steps__item">
-            <span class="about-steps__num" aria-hidden="true">01</span>
-            <div>
-              <h3 class="about-steps__title">Record every movement</h3>
-              <p class="about-steps__text">Log what came in, went out or moved, with the reason attached.</p>
-            </div>
-          </li>
-          <li class="about-steps__item">
-            <span class="about-steps__num" aria-hidden="true">02</span>
-            <div>
-              <h3 class="about-steps__title">Check your counts</h3>
-              <p class="about-steps__text">Run physical counts and reconcile differences before they become losses.</p>
-            </div>
-          </li>
-          <li class="about-steps__item">
-            <span class="about-steps__num" aria-hidden="true">03</span>
-            <div>
-              <h3 class="about-steps__title">Act with confidence</h3>
-              <p class="about-steps__text">Use alerts and reports to reorder at the right time, every time.</p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="about-cta" aria-labelledby="cta-title">
-      <div class="container about-cta__inner">
-        <h2 id="cta-title" class="about-cta__title">Ready to see your stock clearly?</h2>
-        <p class="about-cta__text">Create your free account and set up your first warehouse in minutes.</p>
-        <div class="about-hero__actions">
-          <a class="btn btn--primary btn--lg" href="signup.html">Create free account</a>
-          <a class="btn btn--ghost btn--lg" href="features.html">Explore features</a>
-        </div>
-      </div>
-    </section>
-
   </main>
 
   <footer class="site-footer">
     <div class="container site-footer__inner">
       <a class="brand" href="index.html" aria-label="Stockify home">
-        <img src="assets/logo-mark.svg" width="28" height="28" alt="Stockify logo" loading="lazy">
+        <img class="brand__logo" src="assets/logo-mark.svg" width="24" height="24" alt="" loading="lazy" />
         <span class="brand__name">Stockify</span>
       </a>
       <nav class="site-footer__nav" aria-label="Footer navigation">
@@ -167,10 +90,10 @@
         <a href="services.html">Services</a>
         <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
-        <a href="login.html">Log in</a>
+        <a href="login.html">Login</a>
         <a href="signup.html">Sign up</a>
       </nav>
-      <p class="site-footer__copy">&copy; Stockify. All rights reserved.</p>
+      <p class="site-footer__copy">&copy; Stockify. Tamam huqooq mehfooz hain.</p>
     </div>
   </footer>
 
