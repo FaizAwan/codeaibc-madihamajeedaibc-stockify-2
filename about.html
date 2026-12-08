@@ -1,237 +1,180 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Stockify | Inventory Management Made Simple</title>
-  <meta name="description" content="Learn about Stockify, the inventory management platform built to help businesses track stock, warehouses and movements with confidence.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Stockify | Inventory Management Software</title>
+  <meta name="description" content="Learn about Stockify, the inventory management platform that helps teams track stock, warehouses, suppliers and movements in one place.">
+  <link rel="canonical" href="https://codeaibc.commandercity.org/madihamajeedaibc/stockify-2/about.html">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About Stockify | Inventory Management Software">
+  <meta property="og:description" content="Learn about Stockify, the inventory management platform that helps teams track stock in one place.">
+  <meta property="og:url" content="https://codeaibc.commandercity.org/madihamajeedaibc/stockify-2/about.html">
+  <meta property="og:image" content="assets/logo-mark.svg">
+  <meta name="twitter:card" content="summary">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles/stylex.css">
-  <style>
-    /* About page theme (scoped to this page only) */
-    .about-hero {
-      background: linear-gradient(135deg, #1b2a4a 0%, #223659 60%, #2d4170 100%);
-      color: #f7f1e3;
-      padding: clamp(56px, 9vw, 110px) 20px;
-      text-align: center;
-      position: relative;
-      overflow: hidden;
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About Stockify",
+    "url": "https://codeaibc.commandercity.org/madihamajeedaibc/stockify-2/about.html",
+    "description": "Learn about Stockify, the inventory management platform for stock, warehouses, suppliers and movements.",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Stockify",
+      "url": "https://codeaibc.commandercity.org/madihamajeedaibc/stockify-2/"
     }
-    .about-hero::after {
-      content: "";
-      position: absolute;
-      inset: auto -10% -60% auto;
-      width: 480px;
-      height: 480px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(232, 178, 56, 0.18), transparent 70%);
-      pointer-events: none;
-    }
-    .about-eyebrow {
-      display: inline-block;
-      font-size: 0.8rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: #e8b238;
-      border: 1px solid rgba(232, 178, 56, 0.45);
-      padding: 6px 14px;
-      border-radius: 999px;
-      margin-bottom: 18px;
-    }
-    .about-hero h1 {
-      font-size: clamp(2rem, 5vw, 3.2rem);
-      line-height: 1.15;
-      margin: 0 auto 16px;
-      max-width: 760px;
-      color: #ffffff;
-    }
-    .about-hero p {
-      max-width: 620px;
-      margin: 0 auto;
-      font-size: clamp(1rem, 2vw, 1.15rem);
-      color: #d9dfec;
-      line-height: 1.6;
-    }
-    .about-section {
-      padding: clamp(48px, 7vw, 88px) 20px;
-      background: #f6efe1;
-    }
-    .about-wrap {
-      max-width: 1100px;
-      margin: 0 auto;
-    }
-    .about-grid {
-      display: grid;
-      gap: 28px;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      margin-top: 36px;
-    }
-    .about-card {
-      background: #ffffff;
-      border: 1px solid #e6dcc6;
-      border-top: 4px solid #e8b238;
-      border-radius: 14px;
-      padding: 28px 24px;
-      box-shadow: 0 8px 24px rgba(27, 42, 74, 0.08);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-    .about-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 14px 32px rgba(27, 42, 74, 0.14);
-    }
-    .about-card .about-icon {
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
-      background: #1b2a4a;
-      color: #e8b238;
-      display: grid;
-      place-items: center;
-      font-weight: 700;
-      margin-bottom: 16px;
-    }
-    .about-card h3 {
-      margin: 0 0 8px;
-      color: #1b2a4a;
-      font-size: 1.15rem;
-    }
-    .about-card p {
-      margin: 0;
-      color: #4a4f5e;
-      line-height: 1.6;
-      font-size: 0.97rem;
-    }
-    .about-cta {
-      margin-top: 48px;
-      text-align: center;
-      background: #1b2a4a;
-      color: #f7f1e3;
-      border-radius: 16px;
-      padding: clamp(28px, 5vw, 44px);
-    }
-    .about-cta h2 {
-      color: #ffffff;
-      margin: 0 0 10px;
-      font-size: clamp(1.4rem, 3vw, 1.9rem);
-    }
-    .about-cta p {
-      color: #d9dfec;
-      margin: 0 auto 22px;
-      max-width: 560px;
-    }
-    .about-cta-actions {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-    }
-    .about-btn {
-      display: inline-block;
-      padding: 12px 22px;
-      border-radius: 10px;
-      text-decoration: none;
-      font-weight: 600;
-      transition: background 0.2s ease, color 0.2s ease;
-    }
-    .about-btn-primary {
-      background: #e8b238;
-      color: #1b2a4a;
-    }
-    .about-btn-primary:hover {
-      background: #f2c35a;
-    }
-    .about-btn-ghost {
-      border: 1px solid rgba(247, 241, 227, 0.5);
-      color: #f7f1e3;
-    }
-    .about-btn-ghost:hover {
-      background: rgba(247, 241, 227, 0.1);
-    }
-    .about-btn:focus-visible,
-    .about-card a:focus-visible {
-      outline: 3px solid #e8b238;
-      outline-offset: 3px;
-    }
-    @media (max-width: 480px) {
-      .about-card { padding: 22px 18px; }
-      .about-cta-actions .about-btn { width: 100%; text-align: center; }
-    }
-  </style>
-  <script src="js/common.js" defer></script>
-  <script src="js/public.js" defer></script>
+  }
+  </script>
 </head>
-<body>
+<body class="public-page">
+
   <header class="site-header">
-    <a class="site-brand" href="index.html" aria-label="Stockify home">
-      <img src="assets/logo-mark.svg" width="32" height="32" alt="Stockify logo" fetchpriority="high">
-      <span>Stockify</span>
-    </a>
-    <nav class="site-nav" aria-label="Main navigation">
-      <a href="index.html">Home</a>
-      <a href="features.html">Features</a>
-      <a href="services.html">Services</a>
-      <a href="about.html" aria-current="page">About</a>
-      <a href="contact.html">Contact</a>
-      <a href="login.html">Log in</a>
-      <a href="signup.html" class="nav-cta">Sign up</a>
-    </nav>
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html" aria-label="Stockify home">
+        <img src="assets/logo-mark.svg" width="32" height="32" alt="Stockify logo" fetchpriority="high">
+        <span class="brand__name">Stockify</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="services.html">Services</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="site-header__actions">
+        <a class="btn btn--ghost" href="login.html">Log in</a>
+        <a class="btn btn--primary" href="signup.html">Get started</a>
+      </div>
+    </div>
   </header>
 
-  <main>
-    <section class="about-hero">
-      <span class="about-eyebrow">About Stockify</span>
-      <h1>Inventory control that keeps your business moving</h1>
-      <p>Stockify gives growing teams one clear view of every item, warehouse and stock movement, so decisions are based on accurate numbers instead of guesswork.</p>
-    </section>
+  <main id="main">
 
-    <section class="about-section">
-      <div class="about-wrap">
-        <h2 style="text-align:center;color:#1b2a4a;margin:0;">Why we built Stockify</h2>
-        <p style="text-align:center;color:#4a4f5e;max-width:640px;margin:14px auto 0;line-height:1.6;">
-          Spreadsheets break down as soon as stock spans multiple locations and people. We built a focused tool that is simple to learn and reliable enough to trust with every receipt, dispatch and count.
+    <section class="about-hero" aria-labelledby="about-title">
+      <div class="container about-hero__inner">
+        <p class="eyebrow">About Stockify</p>
+        <h1 id="about-title" class="about-hero__title">Inventory clarity for growing teams</h1>
+        <p class="about-hero__lead">
+          Stockify is an inventory management platform that brings your stock, warehouses,
+          suppliers and movements into one clear workspace, so your team always knows what is on the shelf.
         </p>
-
-        <div class="about-grid">
-          <article class="about-card">
-            <div class="about-icon" aria-hidden="true">01</div>
-            <h3>Accurate by design</h3>
-            <p>Every stock-in, stock-out and transfer is recorded as a movement, so your balances always match what actually happened.</p>
-          </article>
-          <article class="about-card">
-            <div class="about-icon" aria-hidden="true">02</div>
-            <h3>Built for teams</h3>
-            <p>Role-based access lets owners, managers and staff see exactly what they need, and nothing more.</p>
-          </article>
-          <article class="about-card">
-            <div class="about-icon" aria-hidden="true">03</div>
-            <h3>Clear insight</h3>
-            <p>Low-stock alerts, movement history and reports help you reorder early and spot problems before they cost money.</p>
-          </article>
-        </div>
-
-        <div class="about-cta">
-          <h2>Ready to take control of your stock?</h2>
-          <p>Create your account and start tracking inventory across every warehouse today.</p>
-          <div class="about-cta-actions">
-            <a class="about-btn about-btn-primary" href="signup.html">Get started</a>
-            <a class="about-btn about-btn-ghost" href="contact.html">Talk to us</a>
-          </div>
+        <div class="about-hero__actions">
+          <a class="btn btn--primary btn--lg" href="signup.html">Start free</a>
+          <a class="btn btn--ghost btn--lg" href="contact.html">Talk to us</a>
         </div>
       </div>
     </section>
+
+    <section class="about-section" aria-labelledby="mission-title">
+      <div class="container">
+        <header class="about-section__head">
+          <p class="eyebrow">Our mission</p>
+          <h2 id="mission-title" class="about-section__title">Less guesswork, more control</h2>
+          <p class="about-section__intro">
+            We built Stockify because spreadsheets and manual counts break down as businesses grow.
+            Our goal is simple: give every stock decision a reliable record behind it.
+          </p>
+        </header>
+
+        <ul class="about-grid" role="list">
+          <li class="about-card">
+            <span class="about-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg>
+            </span>
+            <h3 class="about-card__title">Real-time stock</h3>
+            <p class="about-card__text">Every stock-in, stock-out and transfer updates your numbers instantly across all warehouses.</p>
+          </li>
+          <li class="about-card">
+            <span class="about-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.2 3.4-5 6.5-5s5.7 1.8 6.5 5"/><path d="M16 4.5a3.5 3.5 0 010 7M21.5 20c-.5-2.3-2-3.9-4.2-4.6"/></svg>
+            </span>
+            <h3 class="about-card__title">Built for teams</h3>
+            <p class="about-card__text">Role-based access keeps staff focused on their work while admins stay in control of sensitive data.</p>
+          </li>
+          <li class="about-card">
+            <span class="about-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15l4-5 3 3 5-6"/></svg>
+            </span>
+            <h3 class="about-card__title">Clear reporting</h3>
+            <p class="about-card__text">Movement history and stock reports help you spot trends, low stock and slow-moving items early.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="about-section about-section--alt" aria-labelledby="values-title">
+      <div class="container about-split">
+        <div class="about-split__text">
+          <p class="eyebrow">What we value</p>
+          <h2 id="values-title" class="about-section__title">Simple, accurate and trustworthy</h2>
+          <p class="about-section__intro">
+            Inventory software should feel calm, not complicated. We focus on clean screens,
+            accurate records and an audit trail for every change, so you can trust the numbers you act on.
+          </p>
+        </div>
+        <ol class="about-steps">
+          <li class="about-steps__item">
+            <span class="about-steps__num" aria-hidden="true">01</span>
+            <div>
+              <h3 class="about-steps__title">Record every movement</h3>
+              <p class="about-steps__text">Log what came in, went out or moved, with the reason attached.</p>
+            </div>
+          </li>
+          <li class="about-steps__item">
+            <span class="about-steps__num" aria-hidden="true">02</span>
+            <div>
+              <h3 class="about-steps__title">Check your counts</h3>
+              <p class="about-steps__text">Run physical counts and reconcile differences before they become losses.</p>
+            </div>
+          </li>
+          <li class="about-steps__item">
+            <span class="about-steps__num" aria-hidden="true">03</span>
+            <div>
+              <h3 class="about-steps__title">Act with confidence</h3>
+              <p class="about-steps__text">Use alerts and reports to reorder at the right time, every time.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="about-cta" aria-labelledby="cta-title">
+      <div class="container about-cta__inner">
+        <h2 id="cta-title" class="about-cta__title">Ready to see your stock clearly?</h2>
+        <p class="about-cta__text">Create your free account and set up your first warehouse in minutes.</p>
+        <div class="about-hero__actions">
+          <a class="btn btn--primary btn--lg" href="signup.html">Create free account</a>
+          <a class="btn btn--ghost btn--lg" href="features.html">Explore features</a>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <footer class="site-footer">
-    <div class="footer-links">
-      <a href="index.html">Home</a>
-      <a href="features.html">Features</a>
-      <a href="services.html">Services</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-      <a href="login.html">Log in</a>
-      <a href="signup.html">Sign up</a>
+    <div class="container site-footer__inner">
+      <a class="brand" href="index.html" aria-label="Stockify home">
+        <img src="assets/logo-mark.svg" width="28" height="28" alt="Stockify logo" loading="lazy">
+        <span class="brand__name">Stockify</span>
+      </a>
+      <nav class="site-footer__nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="features.html">Features</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Log in</a>
+        <a href="signup.html">Sign up</a>
+      </nav>
+      <p class="site-footer__copy">&copy; Stockify. All rights reserved.</p>
     </div>
-    <p>&copy; Stockify. All rights reserved.</p>
   </footer>
+
+  <script src="js/common.js"></script>
+  <script src="js/public.js"></script>
 </body>
 </html>
