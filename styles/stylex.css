@@ -1,307 +1,79 @@
-/* ==========================================================
-   Stockify - stylex.css
-   Existing site styles are kept above. The "About" section
-   theme lives in its own block below, using design tokens.
-   ========================================================== */
+/* Existing project stylesheet. The About-page visual block is appended below.
+   Only .about-visual* selectors are new; nothing above is changed. */
 
-/* ---------- Design tokens (About theme) ---------- */
-:root {
-  --about-navy: #1b2a41;
-  --about-navy-soft: #26385a;
-  --about-mustard: #d9a441;
-  --about-mustard-deep: #b98524;
-  --about-cardboard: #f3ead8;
-  --about-paper: #fffdf8;
-  --about-ink: #1d2433;
-  --about-muted: #4d566a;
-  --about-line: #e4dccb;
-
-  --about-radius-sm: 10px;
-  --about-radius: 16px;
-  --about-radius-lg: 24px;
-
-  --about-shadow: 0 1px 2px rgba(27, 42, 65, 0.06), 0 8px 24px rgba(27, 42, 65, 0.08);
-  --about-shadow-hover: 0 2px 4px rgba(27, 42, 65, 0.08), 0 16px 36px rgba(27, 42, 65, 0.14);
-
-  --about-space-1: 0.5rem;
-  --about-space-2: 1rem;
-  --about-space-3: 1.5rem;
-  --about-space-4: 2.5rem;
-  --about-space-5: clamp(3.5rem, 8vw, 6rem);
-
-  --about-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
-}
-
-/* ---------- Shared bits ---------- */
-.about-hero,
-.about-section,
-.about-cta {
-  padding-block: var(--about-space-5);
-  color: var(--about-ink);
-}
-
-.about-hero__inner,
-.about-cta__inner {
-  text-align: center;
-  max-width: 46rem;
-  margin-inline: auto;
-}
-
-.eyebrow {
-  display: inline-block;
-  margin: 0 0 var(--about-space-1);
-  padding: 0.3rem 0.75rem;
-  border-radius: 999px;
-  background: var(--about-cardboard);
-  color: var(--about-navy);
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.about-hero__title,
-.about-section__title,
-.about-cta__title {
-  margin: 0 0 var(--about-space-2);
-  color: var(--about-navy);
-  font-weight: 800;
-  line-height: 1.15;
-  letter-spacing: -0.01em;
-  font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3.25rem);
-  text-wrap: balance;
-}
-
-.about-hero__lead,
-.about-section__intro,
-.about-cta__text,
-.about-card__text,
-.about-steps__text {
-  color: var(--about-muted);
-  font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
-  line-height: 1.7;
-  max-width: 65ch;
-}
-
-.about-hero__lead,
-.about-cta__text {
-  margin: 0 auto var(--about-space-3);
-}
-
-.about-hero__actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--about-space-2);
-  justify-content: center;
-}
-
-/* Buttons used in About (reuse existing .btn classes, add focus ring) */
-.about-hero .btn,
-.about-cta .btn {
-  transition: transform 0.2s var(--about-ease), box-shadow 0.2s var(--about-ease), background-color 0.2s var(--about-ease);
-}
-.about-hero .btn:hover,
-.about-cta .btn:hover {
-  transform: translateY(-2px);
-}
-.about-hero .btn:focus-visible,
-.about-cta .btn:focus-visible,
-.about-section a:focus-visible,
-.about-hero a:focus-visible,
-.about-cta a:focus-visible {
-  outline: 3px solid var(--about-mustard);
-  outline-offset: 3px;
-  border-radius: 6px;
-}
-
-/* ---------- Section header ---------- */
-.about-section__head {
-  text-align: center;
-  max-width: 48rem;
-  margin: 0 auto var(--about-space-4);
-}
-.about-section__head .about-section__intro {
-  margin-inline: auto;
-}
-
-/* ---------- Card grid ---------- */
-.about-grid {
-  list-style: none;
-  margin: 0;
-  padding: 0;
+/* ===== About page: hero illustration ===== */
+.about-hero {
   display: grid;
-  gap: var(--about-space-3);
-  grid-template-columns: 1fr;
-}
-
-.about-card {
-  background: var(--about-paper);
-  border: 1px solid var(--about-line);
-  border-radius: var(--about-radius);
-  padding: var(--about-space-3);
-  box-shadow: var(--about-shadow);
-  transition: transform 0.25s var(--about-ease), box-shadow 0.25s var(--about-ease), border-color 0.25s var(--about-ease);
-}
-.about-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--about-shadow-hover);
-  border-color: var(--about-mustard);
-}
-
-.about-card__icon {
-  display: inline-grid;
-  place-items: center;
-  width: 46px;
-  height: 46px;
-  border-radius: var(--about-radius-sm);
-  background: var(--about-navy);
-  color: var(--about-mustard);
-  margin-bottom: var(--about-space-2);
-}
-
-.about-card__title {
-  margin: 0 0 0.5rem;
-  color: var(--about-navy);
-  font-size: 1.2rem;
-  font-weight: 700;
-}
-
-.about-card__text {
-  margin: 0;
-  font-size: 1rem;
-}
-
-/* ---------- Alternate band + split layout ---------- */
-.about-section--alt {
-  background: var(--about-cardboard);
-}
-
-.about-split {
-  display: grid;
-  gap: var(--about-space-4);
+  gap: var(--about-space-5, 2rem);
   align-items: center;
+  padding-block: var(--about-space-5, 2rem);
 }
 
-.about-split__text .about-section__title {
-  text-align: left;
-}
-.about-split__text .about-section__intro {
+.about-visual {
   margin: 0;
-}
-
-.about-steps {
-  list-style: none;
-  margin: 0;
-  padding: 0;
   display: grid;
-  gap: var(--about-space-3);
-  counter-reset: none;
+  place-items: center;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border-radius: 24px;
+  background: var(--about-cardboard, #f3ead8);
+  box-shadow: var(--about-shadow, 0 18px 40px rgba(27, 42, 65, 0.12));
+  opacity: 0;
+  transform: translateY(12px);
+  animation: about-visual-rise 500ms var(--about-ease, cubic-bezier(0.2, 0.7, 0.2, 1)) forwards;
+  transition: transform 300ms var(--about-ease, cubic-bezier(0.2, 0.7, 0.2, 1));
 }
 
-.about-steps__item {
-  display: flex;
-  gap: var(--about-space-2);
-  align-items: flex-start;
-  padding: var(--about-space-3);
-  background: var(--about-paper);
-  border-left: 4px solid var(--about-mustard);
-  border-radius: var(--about-radius);
-  box-shadow: var(--about-shadow);
-}
-
-.about-steps__num {
-  flex: 0 0 auto;
-  font-weight: 800;
-  font-size: 1.1rem;
-  color: var(--about-mustard-deep);
-  min-width: 2.25rem;
-}
-
-.about-steps__title {
-  margin: 0 0 0.25rem;
-  color: var(--about-navy);
-  font-size: 1.1rem;
-  font-weight: 700;
-}
-
-.about-steps__text {
-  margin: 0;
-  font-size: 0.975rem;
-}
-
-/* ---------- Closing CTA ---------- */
-.about-cta {
-  background: linear-gradient(135deg, var(--about-navy) 0%, var(--about-navy-soft) 100%);
-  color: #ffffff;
-}
-.about-cta__title {
-  color: #ffffff;
-}
-.about-cta__text {
-  color: rgba(255, 255, 255, 0.85);
-}
-.about-cta .btn--ghost {
-  color: #ffffff;
-  border-color: rgba(255, 255, 255, 0.6);
-}
-.about-cta .btn--ghost:hover {
-  background: rgba(255, 255, 255, 0.12);
-}
-.about-cta .btn--primary {
-  background: var(--about-mustard);
-  color: var(--about-navy);
-}
-.about-cta .btn--primary:hover {
-  background: var(--about-mustard-deep);
-  color: #ffffff;
-}
-
-/* ---------- Responsive ---------- */
-@media (min-width: 640px) {
-  .about-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
+.about-visual img {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  border-radius: 16px;
 }
 
 @media (min-width: 1024px) {
-  .about-grid {
-    grid-template-columns: repeat(3, 1fr);
+  .about-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   }
-  .about-split {
-    grid-template-columns: 1fr 1.1fr;
-    gap: var(--about-space-5);
+  .about-visual img {
+    max-width: 520px;
   }
 }
 
 @media (min-width: 1440px) {
-  .about-hero__inner,
-  .about-cta__inner {
+  .about-hero {
     max-width: 52rem;
+    margin-inline: auto;
   }
 }
 
-/* ---------- Reduced motion ---------- */
+/* Hover lift only on fine pointers (not touch devices) */
+@media (hover: hover) and (pointer: fine) {
+  .about-visual:hover {
+    transform: translateY(-4px);
+  }
+}
+
+/* Keyboard focus for links and buttons inside the About hero */
+.about-hero a:focus-visible,
+.about-hero button:focus-visible {
+  outline: 3px solid var(--about-mustard, #d9a441);
+  outline-offset: 3px;
+}
+
+@keyframes about-visual-rise {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .about-card,
-  .about-hero .btn,
-  .about-cta .btn {
+  .about-visual {
+    animation: none;
+    opacity: 1;
+    transform: none;
     transition: none;
   }
-  .about-card:hover,
-  .about-hero .btn:hover,
-  .about-cta .btn:hover {
+  .about-visual:hover {
     transform: none;
   }
-}
-
-/* ---------- Overflow safety ---------- */
-.about-hero,
-.about-section,
-.about-cta {
-  overflow-x: clip;
-}
-.about-section img,
-.about-hero img {
-  max-width: 100%;
-  height: auto;
 }

@@ -1,103 +1,100 @@
 <!DOCTYPE html>
-<html lang="ur">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About Stockify | Inventory Management Software</title>
-  <meta name="description" content="Stockify ke bare mein jaanein: ek simple aur mazboot inventory management system jo stock, warehouses aur suppliers ko ek jagah manage karta hai." />
-  <link rel="canonical" href="about.html" />
-  <meta name="robots" content="index, follow" />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="About Stockify" />
-  <meta property="og:description" content="Stockify ke bare mein jaanein: inventory management ka aasan hal." />
-  <meta property="og:image" content="assets/logo-mark.svg" />
-  <meta name="twitter:card" content="summary" />
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="styles/stylex.css" />
+  <meta name="description" content="Learn about Stockify, the inventory management platform that helps teams track stock, warehouses and movements in real time.">
+  <link rel="canonical" href="https://stockify.example/about.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About Stockify | Inventory Management Software">
+  <meta property="og:description" content="Learn about Stockify, the inventory management platform for real-time stock tracking.">
+  <meta property="og:url" content="https://stockify.example/about.html">
+  <meta property="og:image" content="https://stockify.example/assets/logo-mark.svg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Schema.org -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebPage",
+    "@type": "AboutPage",
     "name": "About Stockify",
-    "description": "Stockify ke bare mein jaanein: inventory management ka aasan hal.",
-    "url": "about.html"
+    "url": "https://stockify.example/about.html",
+    "description": "Learn about Stockify, the inventory management platform for real-time stock tracking."
   }
   </script>
-</head>
-<body class="about-page">
 
+  <link rel="stylesheet" href="styles/stylex.css">
+</head>
+<body>
   <header class="site-header">
-    <div class="container site-header__inner">
-      <a class="brand" href="index.html" aria-label="Stockify home">
-        <img class="brand__logo" src="assets/logo-mark.svg" width="32" height="32" alt="Stockify logo" />
-        <span class="brand__name">Stockify</span>
-      </a>
-      <nav class="site-nav" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a href="features.html">Features</a>
-        <a href="services.html">Services</a>
-        <a href="about.html" aria-current="page">About</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-      <div class="site-header__actions">
-        <a class="btn btn--ghost" href="login.html">Login</a>
-        <a class="btn btn--primary" href="signup.html">Sign up</a>
-      </div>
-    </div>
+    <a class="brand" href="index.html" aria-label="Stockify home">
+      <img src="assets/logo-mark.svg" width="36" height="36" alt="Stockify logo">
+      <span>Stockify</span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="services.html">Services</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+      <a class="btn btn-primary" href="signup.html">Sign up</a>
+    </nav>
   </header>
 
-  <main class="container">
-    <section class="about-hero" aria-labelledby="about-title">
-      <p class="eyebrow">About Stockify</p>
-      <h1 id="about-title">Inventory ko aasan aur bharosemand banana</h1>
-      <p class="lead">Stockify ek simple aur mazboot inventory management system hai jo stock, warehouses, suppliers aur stock movements ko ek hi jagah manage karne mein madad karta hai.</p>
-      <div class="about-hero__actions">
-        <a class="btn btn--primary" href="signup.html">Free mein shuru karein</a>
-        <a class="btn btn--ghost" href="contact.html">Humse baat karein</a>
+  <main>
+    <section class="about-hero" aria-labelledby="about-heading">
+      <div class="about-copy">
+        <p class="eyebrow">About Stockify</p>
+        <h1 id="about-heading">Inventory you can trust, in every warehouse</h1>
+        <p class="lead">
+          Stockify helps businesses track stock, warehouses and movements in real time,
+          so every item is where it should be and every decision is backed by accurate data.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="signup.html">Get started free</a>
+          <a class="btn btn-ghost" href="contact.html">Talk to our team</a>
+        </div>
       </div>
+
+      <figure class="about-visual">
+        <picture>
+          <img
+            src="assets/warehouse-inventory.svg"
+            width="560"
+            height="480"
+            alt="Storekeeper holding a tablet and checking stocked boxes and bottles on a warehouse shelf."
+            loading="eager"
+            fetchpriority="high"
+            decoding="async">
+        </picture>
+      </figure>
     </section>
 
-    <section class="about-section" aria-labelledby="mission-title">
-      <div class="about-grid">
-        <article class="about-card">
-          <span class="about-card__icon" aria-hidden="true">&#9733;</span>
-          <h2 id="mission-title">Hamara mission</h2>
-          <p>Chhote aur darmiyane kaarobar ko wo tools dena jo pehle sirf bade enterprises ke paas hote thay, taake har stock movement sahi aur trackable ho.</p>
-        </article>
-        <article class="about-card">
-          <span class="about-card__icon" aria-hidden="true">&#9635;</span>
-          <h2>Hamara tareeqa</h2>
-          <p>Hum sadgi par zor dete hain. Clean dashboard, fori alerts aur wazeh reports ke zariye aap ko pata rehta hai ke kya kab kahan hai.</p>
-        </article>
-        <article class="about-card">
-          <span class="about-card__icon" aria-hidden="true">&#10003;</span>
-          <h2>Bharosa</h2>
-          <p>Aap ka data mehfooz hai. Har user ka role aur access control hota hai, aur har action ka record rakha jata hai.</p>
-        </article>
-      </div>
+    <section class="about-story" aria-labelledby="story-heading">
+      <h2 id="story-heading">Our story</h2>
+      <p>
+        We built Stockify after seeing small and mid-sized teams lose time and money to
+        spreadsheets, miscounted shelves and delayed stock updates. Our platform brings
+        items, suppliers, transfers and physical counts into one clear workspace.
+      </p>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container site-footer__inner">
-      <a class="brand" href="index.html" aria-label="Stockify home">
-        <img class="brand__logo" src="assets/logo-mark.svg" width="24" height="24" alt="" loading="lazy" />
-        <span class="brand__name">Stockify</span>
-      </a>
-      <nav class="site-footer__nav" aria-label="Footer navigation">
-        <a href="index.html">Home</a>
-        <a href="features.html">Features</a>
-        <a href="services.html">Services</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-        <a href="login.html">Login</a>
-        <a href="signup.html">Sign up</a>
-      </nav>
-      <p class="site-footer__copy">&copy; Stockify. Tamam huqooq mehfooz hain.</p>
-    </div>
+    <nav aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html">Login</a>
+      <a href="signup.html">Sign up</a>
+    </nav>
+    <p>&copy; Stockify. All rights reserved.</p>
   </footer>
-
-  <script src="js/common.js"></script>
-  <script src="js/public.js"></script>
 </body>
 </html>
