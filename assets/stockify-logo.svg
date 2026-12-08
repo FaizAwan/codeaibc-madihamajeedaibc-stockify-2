@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="48" viewBox="0 0 220 48" role="img" aria-label="Stockify logo">
+  <rect x="0" y="4" width="40" height="40" rx="10" fill="#0f766e"/>
+  <path d="M12 16h16v4H12zM12 23h16v4H12zM12 30h10v4H12z" fill="#ffffff"/>
+  <circle cx="34" cy="30" r="5" fill="#f59e0b"/>
+  <text x="52" y="32" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">Stockify</text>
+</svg>

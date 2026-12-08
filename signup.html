@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign up - CodeAIBC Inventory</title>
+  <link rel="stylesheet" href="styles/stylex.css">
+</head>
+<body>
+  <div class="sx-auth">
+    <div class="sx-auth-card" style="max-width:500px">
+      <div class="sx-card">
+        <a class="sx-logo" href="index.html">Code<span>AIBC</span> Inventory</a>
+        <h2 class="sx-mt-2">Create your business account</h2>
+        <p class="sx-text-muted">Plan: Standard, PKR 6,000 per month. You pay after sign up.</p>
+        <div id="signupMsg" class="sx-hidden"></div>
+        <form id="signupForm" novalidate>
+          <div class="sx-field"><label for="business_name">Business name</label><input class="sx-input" id="business_name" name="business_name" required></div>
+          <div class="sx-field"><label for="full_name">Your full name</label><input class="sx-input" id="full_name" name="full_name" required></div>
+          <div class="sx-field"><label for="email">Email</label><input class="sx-input" id="email" name="email" type="email" required></div>
+          <div class="sx-field"><label for="phone">Phone (optional)</label><input class="sx-input" id="phone" name="phone"></div>
+          <div class="sx-field"><label for="password">Password</label><input class="sx-input" id="password" name="password" type="password" minlength="8" required><div class="sx-hint">At least 8 characters.</div></div>
+          <button class="sx-btn sx-btn-block" type="submit">Create account</button>
+        </form>
+        <p class="sx-text-center sx-mt-2">Already registered? <a href="login.html">Log in</a></p>
+      </div>
+    </div>
+  </div>
+  <script src="js/common.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

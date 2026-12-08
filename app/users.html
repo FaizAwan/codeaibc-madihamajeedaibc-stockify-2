@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Storekeepers - Inventory</title>
+  <link rel="stylesheet" href="../styles/stylex.css">
+</head>
+<body>
+<div class="sx-app">
+  <aside class="sx-sidebar">
+    <a class="sx-brand" href="index.html">CodeAIBC Inventory</a>
+    <nav class="sx-nav">
+      <a href="index.html">Dashboard</a>
+      <div class="sx-nav-label">Setup</div>
+      <a href="items.html">Items</a>
+      <a href="warehouses.html">Warehouses</a>
+      <a href="suppliers.html">Suppliers</a>
+      <div class="sx-nav-label">Stock</div>
+      <a href="stock-in.html">Stock In</a>
+      <a href="stock-out.html">Stock Out</a>
+      <a href="transfers.html">Transfers</a>
+      <a href="count.html">Physical Count</a>
+      <a href="movements.html">Movements</a>
+      <a href="alerts.html">Low-Stock Alerts</a>
+      <a href="report.html">Stock Report</a>
+      <div class="sx-nav-label">Account</div>
+      <a href="users.html">Storekeepers</a>
+      <a href="billing.html">Billing</a>
+      <a href="#" data-logout>Log out</a>
+    </nav>
+  </aside>
+  <main class="sx-main">
+    <div class="sx-topbar">
+      <div class="sx-flex">
+        <button class="sx-btn sx-btn-outline sx-btn-sm sx-menu-btn" data-menu-toggle>Menu</button>
+        <h1 class="sx-mb-0" style="font-size:1.5rem">Storekeepers</h1>
+      </div>
+      <button class="sx-btn" id="addBtn">+ Add storekeeper</button>
+    </div>
+    <div id="pageAlert" class="sx-hidden"></div>
+    <div class="sx-toolbar"><input class="sx-input" id="search" placeholder="Search by name..." aria-label="Search storekeepers"></div>
+    <div class="sx-table-wrap">
+      <table class="sx-table">
+        <thead><tr><th>Name</th><th>Email</th><th>Status</th><th>Actions</th></tr></thead>
+        <tbody id="rows"><tr><td colspan="4" class="sx-empty">Loading...</td></tr></tbody>
+      </table>
+    </div>
+  </main>
+</div>
+<script src="../js/common.js"></script>
+<script src="../js/app-users.js"></script>
+</body>
+</html>

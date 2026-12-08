@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stock In | Stockify</title>
+  <meta name="description" content="Record incoming stock in Stockify, the stock management and inventory tracking app.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles/stylex.css">
+</head>
+<body class="app-body">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <a class="logo" href="../index.html" aria-label="Stockify home">
+        <img src="../assets/stockify-logo.svg" alt="" width="32" height="32">
+        <span>Stock<em>ify</em></span>
+      </a>
+      <nav>
+        <ul class="side-nav">
+          <li><a href="index.html">Dashboard</a></li>
+          <li><a href="items.html">Items</a></li>
+          <li><a href="warehouses.html">Warehouses</a></li>
+          <li><a href="suppliers.html">Suppliers</a></li>
+          <li><a href="stock-in.html" aria-current="page">Stock In</a></li>
+          <li><a href="stock-out.html">Stock Out</a></li>
+          <li><a href="transfers.html">Transfers</a></li>
+          <li><a href="count.html">Physical Count</a></li>
+          <li><a href="movements.html">Movements</a></li>
+          <li><a href="alerts.html">Low Stock Alerts</a></li>
+          <li><a href="report.html">Stock Report</a></li>
+          <li><a href="users.html">Users</a></li>
+          <li><a href="billing.html">Billing</a></li>
+        </ul>
+      </nav>
+      <button class="btn btn-ghost btn-block" id="logout-btn" type="button">Log out</button>
+    </aside>
+
+    <div class="app-main">
+      <header class="app-topbar">
+        <button class="btn btn-ghost nav-toggle" type="button" data-sidebar-toggle aria-controls="sidebar" aria-expanded="false">Menu</button>
+        <h1 class="page-title heading-brand">
+          <img src="../assets/stockify-logo.svg" alt="" width="28" height="28" class="heading-logo">
+          <span>Stock In</span>
+        </h1>
+      </header>
+
+      <main id="main" class="app-content">
+        <section class="card" aria-labelledby="in-form-title">
+          <h2 id="in-form-title" class="card-title">Record stock received</h2>
+          <form id="stock-in-form" class="form-grid" novalidate>
+            <label class="field">
+              <span>Item</span>
+              <select name="item_id" id="in-item" required></select>
+            </label>
+            <label class="field">
+              <span>Warehouse</span>
+              <select name="warehouse_id" id="in-warehouse" required></select>
+            </label>
+            <label class="field">
+              <span>Supplier</span>
+              <select name="supplier_id" id="in-supplier"></select>
+            </label>
+            <label class="field">
+              <span>Quantity</span>
+              <input type="number" name="quantity" id="in-qty" min="1" step="1" required>
+            </label>
+            <label class="field field-full">
+              <span>Note</span>
+              <input type="text" name="note" id="in-note" maxlength="255" placeholder="Optional reference or remarks">
+            </label>
+            <div class="form-actions field-full">
+              <button class="btn btn-primary" type="submit" id="in-submit">Save stock in</button>
+              <p class="form-status" id="in-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </section>
+
+        <section class="card" aria-labelledby="in-recent-title">
+          <div class="card-head">
+            <h2 id="in-recent-title" class="card-title">Recent stock in</h2>
+            <input type="search" class="search" id="in-search" placeholder="Search item or warehouse" aria-label="Search recent stock in">
+          </div>
+          <div class="table-wrap">
+            <table class="table">
+              <caption class="sr-only">Recent stock in movements</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Date</th>
+                  <th scope="col">Item</th>
+                  <th scope="col">Warehouse</th>
+                  <th scope="col">Quantity</th>
+                  <th scope="col">Supplier</th>
+                </tr>
+              </thead>
+              <tbody id="in-recent-body"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/app-stock.js"></script>
+</body>
+</html>

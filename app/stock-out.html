@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stock Out | Stockify</title>
+  <meta name="description" content="Record outgoing stock in Stockify, the stock management and inventory tracking app.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles/stylex.css">
+</head>
+<body class="app-body">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <a class="logo" href="../index.html" aria-label="Stockify home">
+        <img src="../assets/stockify-logo.svg" alt="" width="32" height="32">
+        <span>Stock<em>ify</em></span>
+      </a>
+      <nav>
+        <ul class="side-nav">
+          <li><a href="index.html">Dashboard</a></li>
+          <li><a href="items.html">Items</a></li>
+          <li><a href="warehouses.html">Warehouses</a></li>
+          <li><a href="suppliers.html">Suppliers</a></li>
+          <li><a href="stock-in.html">Stock In</a></li>
+          <li><a href="stock-out.html" aria-current="page">Stock Out</a></li>
+          <li><a href="transfers.html">Transfers</a></li>
+          <li><a href="count.html">Physical Count</a></li>
+          <li><a href="movements.html">Movements</a></li>
+          <li><a href="alerts.html">Low Stock Alerts</a></li>
+          <li><a href="report.html">Stock Report</a></li>
+          <li><a href="users.html">Users</a></li>
+          <li><a href="billing.html">Billing</a></li>
+        </ul>
+      </nav>
+      <button class="btn btn-ghost btn-block" id="logout-btn" type="button">Log out</button>
+    </aside>
+
+    <div class="app-main">
+      <header class="app-topbar">
+        <button class="btn btn-ghost nav-toggle" type="button" data-sidebar-toggle aria-controls="sidebar" aria-expanded="false">Menu</button>
+        <h1 class="page-title heading-brand">
+          <img src="../assets/stockify-logo.svg" alt="" width="28" height="28" class="heading-logo">
+          <span>Stock Out</span>
+        </h1>
+      </header>
+
+      <main id="main" class="app-content">
+        <section class="card" aria-labelledby="out-form-title">
+          <h2 id="out-form-title" class="card-title">Record stock issued</h2>
+          <form id="stock-out-form" class="form-grid" novalidate>
+            <label class="field">
+              <span>Item</span>
+              <select name="item_id" id="out-item" required></select>
+            </label>
+            <label class="field">
+              <span>Warehouse</span>
+              <select name="warehouse_id" id="out-warehouse" required></select>
+            </label>
+            <label class="field">
+              <span>Quantity</span>
+              <input type="number" name="quantity" id="out-qty" min="1" step="1" required>
+            </label>
+            <label class="field">
+              <span>Reason</span>
+              <input type="text" name="note" id="out-note" maxlength="255" placeholder="Sale, damage, issue to department">
+            </label>
+            <div class="form-actions field-full">
+              <button class="btn btn-primary" type="submit" id="out-submit">Save stock out</button>
+              <p class="form-status" id="out-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </section>
+
+        <section class="card" aria-labelledby="out-recent-title">
+          <div class="card-head">
+            <h2 id="out-recent-title" class="card-title">Recent stock out</h2>
+            <input type="search" class="search" id="out-search" placeholder="Search item or warehouse" aria-label="Search recent stock out">
+          </div>
+          <div class="table-wrap">
+            <table class="table">
+              <caption class="sr-only">Recent stock out movements</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Date</th>
+                  <th scope="col">Item</th>
+                  <th scope="col">Warehouse</th>
+                  <th scope="col">Quantity</th>
+                  <th scope="col">Reason</th>
+                </tr>
+              </thead>
+              <tbody id="out-recent-body"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="../js/common.js"></script>
+  <script src="../js/app-stock.js"></script>
+</body>
+</html>

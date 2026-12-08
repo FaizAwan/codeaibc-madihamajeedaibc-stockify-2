@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /config/
+Disallow: /database/
+
+Sitemap: https://codeaibc.commandercity.org/madihamajeedaibc/my-first-project/sitemap.xml

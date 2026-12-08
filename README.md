@@ -1,2 +1,5 @@
-# codeaibc-madihamajeedaibc-stockify-2
-stockify by madiha
+# stockify
+
+Built by **madiha** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/madihamajeedaibc/stockify-2/

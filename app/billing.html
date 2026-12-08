@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Billing - Inventory</title>
+  <link rel="stylesheet" href="../styles/stylex.css">
+</head>
+<body>
+<div class="sx-app">
+  <aside class="sx-sidebar">
+    <a class="sx-brand" href="index.html">CodeAIBC Inventory</a>
+    <nav class="sx-nav">
+      <a href="index.html">Dashboard</a>
+      <div class="sx-nav-label">Setup</div>
+      <a href="items.html">Items</a>
+      <a href="warehouses.html">Warehouses</a>
+      <a href="suppliers.html">Suppliers</a>
+      <div class="sx-nav-label">Stock</div>
+      <a href="stock-in.html">Stock In</a>
+      <a href="stock-out.html">Stock Out</a>
+      <a href="transfers.html">Transfers</a>
+      <a href="count.html">Physical Count</a>
+      <a href="movements.html">Movements</a>
+      <a href="alerts.html">Low-Stock Alerts</a>
+      <a href="report.html">Stock Report</a>
+      <div class="sx-nav-label">Account</div>
+      <a href="users.html">Storekeepers</a>
+      <a href="billing.html">Billing</a>
+      <a href="#" data-logout>Log out</a>
+    </nav>
+  </aside>
+  <main class="sx-main">
+    <div class="sx-topbar">
+      <div class="sx-flex">
+        <button class="sx-btn sx-btn-outline sx-btn-sm sx-menu-btn" data-menu-toggle>Menu</button>
+        <h1 class="sx-mb-0" style="font-size:1.5rem">Billing &amp; Subscription</h1>
+      </div>
+    </div>
+    <div id="pageAlert" class="sx-hidden"></div>
+    <div class="sx-grid sx-grid-2">
+      <div class="sx-card">
+        <h3>Pay PKR 6,000 for 30 days</h3>
+        <p class="sx-text-muted">Pay with JazzCash, EasyPaisa or card (activates at once after confirmation), or by bank transfer (a super admin approves it).</p>
+        <form id="payForm" novalidate>
+          <div class="sx-field">
+            <label for="method">Payment method</label>
+            <select class="sx-select" id="method" name="method" required>
+              <option value="jazzcash">JazzCash</option>
+              <option value="easypaisa">EasyPaisa</option>
+              <option value="card">Card</option>
+              <option value="bank_transfer">Bank transfer</option>
+            </select>
+          </div>
+          <div class="sx-field"><label for="reference">Transaction ID / reference</label><input class="sx-input" id="reference" name="reference" required maxlength="120"></div>
+          <button class="sx-btn" type="submit">Submit payment</button>
+        </form>
+      </div>
+      <div class="sx-card">
+        <h3>Payment history</h3>
+        <div class="sx-table-wrap" style="box-shadow:none">
+          <table class="sx-table"><thead><tr><th>Date</th><th>Amount</th><th>Method</th><th>Status</th></tr></thead>
+          <tbody id="rows"><tr><td colspan="4" class="sx-empty">Loading...</td></tr></tbody></table>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="../js/common.js"></script>
+<script src="../js/app-billing.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Low-Stock Alerts - Inventory</title>
+  <link rel="stylesheet" href="../styles/stylex.css">
+</head>
+<body>
+<div class="sx-app">
+  <aside class="sx-sidebar">
+    <a class="sx-brand" href="index.html">CodeAIBC Inventory</a>
+    <nav class="sx-nav">
+      <a href="index.html">Dashboard</a>
+      <div class="sx-nav-label" data-manager-only>Setup</div>
+      <a href="items.html" data-manager-only>Items</a>
+      <a href="warehouses.html" data-manager-only>Warehouses</a>
+      <a href="suppliers.html" data-manager-only>Suppliers</a>
+      <div class="sx-nav-label">Stock</div>
+      <a href="stock-in.html">Stock In</a>
+      <a href="stock-out.html">Stock Out</a>
+      <a href="transfers.html">Transfers</a>
+      <a href="count.html">Physical Count</a>
+      <a href="movements.html">Movements</a>
+      <a href="alerts.html">Low-Stock Alerts</a>
+      <a href="report.html">Stock Report</a>
+      <div class="sx-nav-label" data-manager-only>Account</div>
+      <a href="users.html" data-manager-only>Storekeepers</a>
+      <a href="billing.html" data-manager-only>Billing</a>
+      <a href="#" data-logout>Log out</a>
+    </nav>
+  </aside>
+  <main class="sx-main">
+    <div class="sx-topbar">
+      <div class="sx-flex">
+        <button class="sx-btn sx-btn-outline sx-btn-sm sx-menu-btn" data-menu-toggle>Menu</button>
+        <h1 class="sx-mb-0" style="font-size:1.5rem">Low-Stock Alerts</h1>
+      </div>
+    </div>
+    <div class="sx-table-wrap">
+      <table class="sx-table">
+        <thead><tr><th>SKU</th><th>Item</th><th>On hand</th><th>Reorder level</th><th>Status</th></tr></thead>
+        <tbody id="rows"><tr><td colspan="5" class="sx-empty">Loading...</td></tr></tbody>
+      </table>
+    </div>
+  </main>
+</div>
+<script src="../js/common.js"></script>
+<script src="../js/app-alerts.js"></script>
+</body>
+</html>

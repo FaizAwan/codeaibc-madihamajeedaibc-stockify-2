@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stock Report - Inventory</title>
+  <link rel="stylesheet" href="../styles/stylex.css">
+</head>
+<body>
+<div class="sx-app">
+  <aside class="sx-sidebar">
+    <a class="sx-brand" href="index.html">CodeAIBC Inventory</a>
+    <nav class="sx-nav">
+      <a href="index.html">Dashboard</a>
+      <div class="sx-nav-label" data-manager-only>Setup</div>
+      <a href="items.html" data-manager-only>Items</a>
+      <a href="warehouses.html" data-manager-only>Warehouses</a>
+      <a href="suppliers.html" data-manager-only>Suppliers</a>
+      <div class="sx-nav-label">Stock</div>
+      <a href="stock-in.html">Stock In</a>
+      <a href="stock-out.html">Stock Out</a>
+      <a href="transfers.html">Transfers</a>
+      <a href="count.html">Physical Count</a>
+      <a href="movements.html">Movements</a>
+      <a href="alerts.html">Low-Stock Alerts</a>
+      <a href="report.html">Stock Report</a>
+      <div class="sx-nav-label" data-manager-only>Account</div>
+      <a href="users.html" data-manager-only>Storekeepers</a>
+      <a href="billing.html" data-manager-only>Billing</a>
+      <a href="#" data-logout>Log out</a>
+    </nav>
+  </aside>
+  <main class="sx-main">
+    <div class="sx-topbar sx-no-print">
+      <div class="sx-flex">
+        <button class="sx-btn sx-btn-outline sx-btn-sm sx-menu-btn" data-menu-toggle>Menu</button>
+        <h1 class="sx-mb-0" style="font-size:1.5rem">Stock Report</h1>
+      </div>
+      <button class="sx-btn" id="printBtn">Print report</button>
+    </div>
+    <div class="sx-toolbar sx-no-print">
+      <label>From <input class="sx-input" type="date" id="from"></label>
+      <label>To <input class="sx-input" type="date" id="to"></label>
+      <button class="sx-btn sx-btn-outline" id="runBtn">Run report</button>
+    </div>
+    <div class="sx-card sx-mb-2" id="reportHead">
+      <h2 class="sx-mb-0">Stock Report</h2>
+      <p class="sx-text-muted sx-mb-0" id="period"></p>
+    </div>
+    <div class="sx-table-wrap">
+      <table class="sx-table">
+        <thead><tr><th>SKU</th><th>Item</th><th>Unit</th><th>Qty in</th><th>Qty out</th><th>On hand</th><th>Unit price</th><th>Value</th></tr></thead>
+        <tbody id="rows"><tr><td colspan="8" class="sx-empty">Loading...</td></tr></tbody>
+        <tfoot id="totals"></tfoot>
+      </table>
+    </div>
+  </main>
+</div>
+<script src="../js/common.js"></script>
+<script src="../js/app-report.js"></script>
+</body>
+</html>

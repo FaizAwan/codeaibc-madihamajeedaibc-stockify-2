@@ -1,0 +1,24 @@
+/* Logo beside page headings (loaded by app pages with the stock pages) */
+.heading-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0;
+}
+
+.heading-logo {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+.heading-brand span {
+  line-height: 1.2;
+}
+
+@media (max-width: 480px) {
+  .heading-logo {
+    width: 24px;
+    height: 24px;
+  }
+}

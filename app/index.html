@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Inventory</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles/stylex.css">
+  <style>
+    .sx-brand { display: flex; align-items: center; gap: 0.5rem; }
+    .sx-brand img { width: 30px; height: 30px; flex-shrink: 0; }
+    @media (max-width: 480px) { .sx-brand img { width: 26px; height: 26px; } }
+  </style>
+</head>
+<body>
+<div class="sx-app">
+  <aside class="sx-sidebar">
+    <a class="sx-brand" href="index.html"><img src="../assets/logo-mark.svg" alt="" width="30" height="30"><span>CodeAIBC Inventory</span></a>
+    <nav class="sx-nav">
+      <a href="index.html">Dashboard</a>
+      <div class="sx-nav-label" data-manager-only>Setup</div>
+      <a href="items.html" data-manager-only>Items</a>
+      <a href="warehouses.html" data-manager-only>Warehouses</a>
+      <a href="suppliers.html" data-manager-only>Suppliers</a>
+      <div class="sx-nav-label">Stock</div>
+      <a href="stock-in.html">Stock In</a>
+      <a href="stock-out.html">Stock Out</a>
+      <a href="transfers.html">Transfers</a>
+      <a href="count.html">Physical Count</a>
+      <a href="movements.html">Movements</a>
+      <a href="alerts.html">Low-Stock Alerts</a>
+      <a href="report.html">Stock Report</a>
+      <div class="sx-nav-label" data-manager-only>Account</div>
+      <a href="users.html" data-manager-only>Storekeepers</a>
+      <a href="billing.html" data-manager-only>Billing</a>
+      <a href="#" data-logout>Log out</a>
+    </nav>
+  </aside>
+  <main class="sx-main">
+    <div class="sx-topbar">
+      <div class="sx-flex">
+        <button class="sx-btn sx-btn-outline sx-btn-sm sx-menu-btn" data-menu-toggle>Menu</button>
+        <div>
+          <h1 class="sx-mb-0" style="font-size:1.5rem">Dashboard</h1>
+          <span class="sx-text-muted">Welcome, <span data-user-name></span> (<span data-user-role></span>)</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="pageAlert" class="sx-hidden"></div>
+
+    <div class="sx-grid sx-grid-4">
+      <div class="sx-card"><div class="sx-card-title">Items</div><div class="sx-stat-value" id="stItems">0</div><div class="sx-stat-sub">Products tracked</div></div>
+      <div class="sx-card"><div class="sx-card-title">Units in stock</div><div class="sx-stat-value" id="stUnits">0</div><div class="sx-stat-sub">All warehouses</div></div>
+      <div class="sx-card"><div class="sx-card-title">Stock value</div><div class="sx-stat-value" id="stValue">PKR 0</div><div class="sx-stat-sub">At unit price</div></div>
+      <div class="sx-card"><div class="sx-card-title">Low-stock items</div><div class="sx-stat-value sx-text-danger" id="stLow">0</div><div class="sx-stat-sub"><a href="alerts.html">View alerts</a></div></div>
+    </div>
+
+    <div class="sx-grid sx-grid-3 sx-mt-2">
+      <div class="sx-card"><div class="sx-card-title">Warehouses</div><div class="sx-stat-value" id="stWh">0</div></div>
+      <div class="sx-card"><div class="sx-card-title">Suppliers</div><div class="sx-stat-value" id="stSup">0</div></div>
+      <div class="sx-card"><div class="sx-card-title">Today in / out</div><div class="sx-stat-value" id="stToday">0 / 0</div></div>
+    </div>
+
+    <div class="sx-card sx-mt-3">
+      <h3>Quick actions</h3>
+      <div class="sx-flex sx-wrap">
+        <a class="sx-btn" href="stock-in.html">+ Stock In</a>
+        <a class="sx-btn sx-btn-outline" href="stock-out.html">- Stock Out</a>
+        <a class="sx-btn sx-btn-outline" href="transfers.html">Transfer</a>
+        <a class="sx-btn sx-btn-outline" href="report.html">Print report</a>
+      </div>
+    </div>
+  </main>
+</div>
+<script src="../js/common.js"></script>
+<script src="../js/app-dashboard.js"></script>
+</body>
+</html>
